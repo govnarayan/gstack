@@ -8,6 +8,8 @@ python skills/strategic-finance/scripts/operating_model.py skills/strategic-fina
 python -m unittest discover -s skills/strategic-finance/tests
 ```
 
+The [operating model workbook](operating-model.xlsx) holds the same cases as live formulas. Pick a scenario ID on Review. Checks compares the workbook's revenue, contribution, lowest cash and backlog with the Python replay.
+
 The fixture uses billable consumption, full-month billing from go-live, next-month collections and same-month spend. Compute is a minimum-spend floor, with overage at the modeled variable cost. Gross profit deducts modeled compute. Contribution also deducts cash payroll, commissions and one-time project costs and includes modeled savings. It is an operating comparison under stated assumptions. Adapt the method for lagged or partial billing, cost classification, payables, working capital and live accounting.
 
 ## Standalone AI product

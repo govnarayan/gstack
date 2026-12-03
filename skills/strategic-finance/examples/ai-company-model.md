@@ -25,8 +25,12 @@ The application charges an annual platform fee plus separate consumption. A capp
 
 The case uses expected customer counts and simplified monthly lags. All terms are invented, including commission amortization, lease payments and financing. The model excludes actuals, purchase accounting, entity consolidation, tax schedules and intra-month liquidity. It includes company-wide statement totals for one synthetic enterprise AI application. The other AI archetypes in the skill describe how to adapt the build.
 
-## Rebuild and verify
+## Verify
 
-The [assumptions](../assets/ai-application-example/assumptions.json) supply the fixture. The committed workbook is the reference copy, and the tests check it directly. The [workbook generator](../scripts/build_ai_company_model.mjs) depends on `@oai/artifact-tool`, which is not published on npm, so most readers cannot rerun it. Where that package is available, run the generator with Node. Set `GSTACK_NODE_MODULES` to the runtime node_modules path when the package is installed outside the repository. The first command argument can override the workbook output path.
+The [assumptions](../assets/ai-application-example/assumptions.json) record the inputs the workbook was built from. Change scenarios and inputs in the workbook itself, where the formulas recalculate.
 
-Run [the workbook check](../scripts/check_ai_company_model.py) on the exported file. To independently check each scenario export, set `GSTACK_EXPORT_SCENARIOS` to a scratch directory before running the generator. The same live inputs are editable in the workbook.
+Run [the workbook check](../scripts/check_ai_company_model.py) on the workbook or on a copy you have edited and saved from Excel. It reconciles the balance sheet, cash and deferred revenue from the saved values, so it catches a broken formula or a hard-coded number.
+
+```text
+python skills/strategic-finance/scripts/check_ai_company_model.py skills/strategic-finance/examples/ai-company-model.xlsx
+```
