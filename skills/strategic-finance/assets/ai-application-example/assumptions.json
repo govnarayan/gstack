@@ -1,0 +1,356 @@
+{
+  "name": "Relay AI (synthetic)",
+  "months": 24,
+  "scenarioNames": [
+    "Base",
+    "Slow activation",
+    "Owned compute expansion"
+  ],
+  "opening": {
+    "cash": 10500,
+    "ar": 680,
+    "deferred": 1980,
+    "customers": 60,
+    "gpuPrepaid": 0,
+    "commissions": 210,
+    "ppe": 320,
+    "rou": 280,
+    "lease": 280,
+    "ap": 290,
+    "debt": 900,
+    "paidInCapital": 17500,
+    "retainedEarnings": -8960
+  },
+  "drivers": {
+    "eligible": [
+      32,
+      30,
+      32
+    ],
+    "attach": [
+      0.27,
+      0.23,
+      0.27
+    ],
+    "deploymentSlots": [
+      7,
+      4,
+      7
+    ],
+    "addedSlots": [
+      2,
+      2,
+      2
+    ],
+    "slotRampMonth": [
+      7,
+      10,
+      7
+    ],
+    "renewal": [
+      0.94,
+      0.88,
+      0.94
+    ],
+    "platformMonthly": [
+      6,
+      6,
+      6
+    ],
+    "usagePerLive": [
+      19,
+      16,
+      19
+    ],
+    "usageRate": [
+      1.7,
+      1.6,
+      1.7
+    ],
+    "accepted": [
+      0.94,
+      0.88,
+      0.94
+    ],
+    "billable": [
+      0.91,
+      0.84,
+      0.91
+    ],
+    "fallback": [
+      0.15,
+      0.27,
+      0.15
+    ],
+    "inputK": [
+      3.4,
+      3.8,
+      3.4
+    ],
+    "outputK": [
+      0.75,
+      0.9,
+      0.75
+    ],
+    "cacheShare": [
+      0.52,
+      0.37,
+      0.52
+    ],
+    "inputRate": [
+      9,
+      9,
+      9
+    ],
+    "cachedRate": [
+      1.8,
+      1.8,
+      1.8
+    ],
+    "outputRate": [
+      33,
+      33,
+      33
+    ],
+    "toolRate": [
+      0.055,
+      0.065,
+      0.055
+    ],
+    "humanShare": [
+      0.09,
+      0.17,
+      0.09
+    ],
+    "minutes": [
+      5,
+      6,
+      5
+    ],
+    "reviewHourly": [
+      36,
+      36,
+      36
+    ],
+    "cloudQuarterTopup": [
+      320,
+      380,
+      320
+    ],
+    "firstCloudMonth": [
+      1,
+      1,
+      1
+    ],
+    "supportFte": [
+      12,
+      12,
+      12
+    ],
+    "rdFte": [
+      39,
+      37,
+      39
+    ],
+    "smFte": [
+      24,
+      22,
+      24
+    ],
+    "gaFte": [
+      10,
+      10,
+      10
+    ],
+    "supportHireEvery": [
+      3,
+      5,
+      3
+    ],
+    "rdHireEvery": [
+      2,
+      4,
+      2
+    ],
+    "smHireEvery": [
+      3,
+      5,
+      3
+    ],
+    "gaHireEvery": [
+      6,
+      8,
+      6
+    ],
+    "supportCost": [
+      12.5,
+      12.5,
+      12.5
+    ],
+    "rdCost": [
+      17,
+      17,
+      17
+    ],
+    "smCost": [
+      15,
+      15,
+      15
+    ],
+    "gaCost": [
+      15,
+      15,
+      15
+    ],
+    "sbcRate": [
+      0.14,
+      0.14,
+      0.14
+    ],
+    "rdCompute": [
+      225,
+      250,
+      225
+    ],
+    "rdOther": [
+      95,
+      95,
+      95
+    ],
+    "smOther": [
+      130,
+      120,
+      130
+    ],
+    "gaOther": [
+      82,
+      82,
+      82
+    ],
+    "newCommissionPct": [
+      0.075,
+      0.075,
+      0.075
+    ],
+    "renewCommissionPct": [
+      0.025,
+      0.025,
+      0.025
+    ],
+    "commissionMonths": [
+      36,
+      36,
+      36
+    ],
+    "existingCommissionMonths": [
+      24,
+      24,
+      24
+    ],
+    "maintenanceCapex": [
+      10,
+      10,
+      10
+    ],
+    "ownedCapex": [
+      0,
+      0,
+      2700
+    ],
+    "capexMonth": [
+      4,
+      4,
+      4
+    ],
+    "readyMonth": [
+      5,
+      5,
+      6
+    ],
+    "requestedOwnedShare": [
+      0,
+      0,
+      0.55
+    ],
+    "usableOwnedTaskCapacity": [
+      0,
+      0,
+      2400
+    ],
+    "ownedPowerPerTask": [
+      0,
+      0,
+      0.016
+    ],
+    "ownedFixedOpex": [
+      0,
+      0,
+      55
+    ],
+    "ownedLife": [
+      36,
+      36,
+      36
+    ],
+    "openingPpeLife": [
+      24,
+      24,
+      24
+    ],
+    "maintenanceLife": [
+      36,
+      36,
+      36
+    ],
+    "leaseRate": [
+      0.005,
+      0.005,
+      0.005
+    ],
+    "leaseCashRent": [
+      17,
+      17,
+      17
+    ],
+    "debtMonthlyRate": [
+      0.008,
+      0.008,
+      0.009
+    ],
+    "debtDraw": [
+      0,
+      0,
+      1900
+    ],
+    "debtDrawMonth": [
+      4,
+      4,
+      4
+    ],
+    "debtPrincipal": [
+      38,
+      38,
+      75
+    ],
+    "equityRaise": [
+      8500,
+      8500,
+      8500
+    ],
+    "equityRaiseMonth": [
+      8,
+      8,
+      8
+    ],
+    "cashTax": [
+      0,
+      0,
+      0
+    ],
+    "cashFloor": [
+      2200,
+      2200,
+      2200
+    ]
+  }
+}

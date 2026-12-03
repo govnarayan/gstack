@@ -1,6 +1,6 @@
 # GStack
 
-GStack is an AI skill library for Strategy & Operations, BizOps and Chief of Staff teams. It helps operators turn ambiguous problems into decisions, plans and follow-through.
+GStack is an AI skill library for Strategy & Operations, BizOps, Chief of Staff and Strategic Finance teams. It helps operators turn ambiguous problems into decisions, plans and follow-through.
 
 The library is built for US venture-backed startups and public companies. It covers decisions about growth, capital, people, and how teams work together.
 
@@ -16,7 +16,7 @@ Share the relevant skill with your AI assistant. Tell it the decision you face, 
 
 | Work | Skills |
 |---|---|
-| Set direction and allocate resources | [Strategy](skills/strategy/SKILL.md), [Planning and goals](skills/planning-and-goals/SKILL.md), [Financial resource decisions](skills/financial-resource-decisions/SKILL.md), [Fundraising and capital](skills/fundraising-and-capital/SKILL.md) |
+| Set direction and allocate resources | [Strategy](skills/strategy/SKILL.md), [Planning and goals](skills/planning-and-goals/SKILL.md), [Financial resource decisions](skills/financial-resource-decisions/SKILL.md), [Strategic finance](skills/strategic-finance/SKILL.md), [Fundraising and capital](skills/fundraising-and-capital/SKILL.md) |
 | Find and grow a market | [Product and market](skills/product-and-market/SKILL.md), [Commercial strategy](skills/commercial-strategy/SKILL.md) |
 | Run the business | [Operating cadence](skills/operating-cadence/SKILL.md), [Cross-functional execution](skills/cross-functional-execution/SKILL.md), [Executive support](skills/executive-support/SKILL.md), [Startup finance, legal and people operations](skills/g-and-a-operations/SKILL.md) |
 | Build teams and solve problems | [Company context](skills/company-context/SKILL.md), [Workplace problem solving](skills/workplace-problem-solving/SKILL.md), [Organization and change](skills/organization-and-change/SKILL.md), [Talent and hiring](skills/talent-and-hiring/SKILL.md) |

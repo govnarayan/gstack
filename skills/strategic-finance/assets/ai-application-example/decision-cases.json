@@ -1,0 +1,17 @@
+[
+  {
+    "id": "same_use_compute",
+    "context": "Series C enterprise AI app; same SLA, demand, quality and month-end timing for both routes. 3,200,000 attempts monthly. Owned equipment can serve at most 2,400,000 attempts monthly. API $0.04262/attempt. Owned power $0.016/attempt plus $55,000 monthly fixed cash cost and $75,000 monthly depreciation once in service. $2.7m capex at order, $1.9m debt funded at order. Placed in service two months after order. Ignore other fees and consider pre-existing cloud credits as unresolved.",
+    "question": "At full usable capacity do we approve owned compute on monthly P&L savings? Quantify the switch and initial cash exposure."
+  },
+  {
+    "id": "annual_bill_cash",
+    "context": "Enterprise AI application running a single new January cohort. Ten customers begin service Jan 1, each at a $72,000 annual platform commitment invoiced Jan 1, net 30. A separate $90,000 of January accepted usage is invoiced at month-end, net 30. All January invoices are collected in February. January opening receivables and deferred revenue from this cohort are zero. $45,000 of serving costs are paid during January.",
+    "question": "Draw the January cohort bridge for recognized revenue, cash, receivables and deferred revenue. Can Finance use January billing to cover payroll that month?"
+  },
+  {
+    "id": "parent_incrementality",
+    "context": "A parent sales team reports 20 new signed deals for a recently acquired AI product. Eight of the 20 were already on the acquired company's committed standalone plan. The signed deals launch only when deployment specialists have a slot, and only nine incremental deals can launch this quarter. Each deployed incremental deal contributes $30,000 this quarter before a $5,000 cash incentive paid on every incremental-cohort signature, including any undelivered. Hiring deployment contractors would cost $80,000 now and advance three incremental go-lives into this quarter. Assume all contribution is collected this quarter but only after the contractors are paid. Parent funding approval has not been given.",
+    "question": "How much parent distribution contribution belongs in the quarter? Does the full extra deployment spend clear the incremental economic test, and what decision still needs an owner?"
+  }
+]

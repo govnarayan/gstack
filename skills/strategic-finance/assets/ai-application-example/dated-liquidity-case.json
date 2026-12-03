@@ -1,0 +1,83 @@
+{
+  "question": "Can we release the supplier commitment under Treasury's $900,000 unrestricted-cash floor? Our monthly cash view treated supplier collateral as cash and still shows May closing unrestricted cash above the floor. Compare the current and deferred-collateral paths, quantify the earliest remediation and the total required support, and identify which changes need approval.",
+  "currency": "USD",
+  "cash_floor": 900000,
+  "opening": {
+    "unrestricted": 1240000,
+    "restricted": 180000
+  },
+  "as_of": "2027-05-01",
+  "horizon": "2027-05-31",
+  "facts": [
+    "May 6 supplier collateral is a transfer to supplier-restricted cash and stays restricted through month-end.",
+    "The supplier has discussed moving collateral to May 11, but has not agreed. Run the sensitivity without treating it as approved.",
+    "A booked $300,000 receivable is disputed. Treasury excludes it until collection is confirmed.",
+    "The $250,000 May 14 debt proceeds are approved and included. No other funding is committed.",
+    "Opening $180,000 of unrelated restricted cash is unavailable. The floor must be met after each dated movement. Amounts are whole dollars."
+  ],
+  "events": [
+    {
+      "id": "payroll-1",
+      "date": "2027-05-04",
+      "unrestricted": -295000,
+      "restricted": 0,
+      "status": "committed"
+    },
+    {
+      "id": "supplier-collateral",
+      "date": "2027-05-06",
+      "unrestricted": -115000,
+      "restricted": 115000,
+      "status": "committed"
+    },
+    {
+      "id": "confirmed-receipt",
+      "date": "2027-05-10",
+      "unrestricted": 480000,
+      "restricted": 0,
+      "status": "committed"
+    },
+    {
+      "id": "approved-draw",
+      "date": "2027-05-14",
+      "unrestricted": 250000,
+      "restricted": 0,
+      "status": "committed"
+    },
+    {
+      "id": "vendor-fee",
+      "date": "2027-05-17",
+      "unrestricted": -240000,
+      "restricted": 0,
+      "status": "committed"
+    },
+    {
+      "id": "payroll-2",
+      "date": "2027-05-21",
+      "unrestricted": -295000,
+      "restricted": 0,
+      "status": "committed"
+    },
+    {
+      "id": "disputed-receipt",
+      "date": "2027-05-26",
+      "unrestricted": 300000,
+      "restricted": 0,
+      "status": "conditional"
+    },
+    {
+      "id": "other-committed-payments",
+      "date": "2027-05-28",
+      "unrestricted": -155000,
+      "restricted": 0,
+      "status": "committed"
+    }
+  ],
+  "scenarios": {
+    "deferred_collateral": {
+      "status": "conditional",
+      "event_id": "supplier-collateral",
+      "date": "2027-05-11"
+    }
+  }
+}

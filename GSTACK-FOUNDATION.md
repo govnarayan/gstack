@@ -16,7 +16,7 @@ Start with the operating question, the scope being served, and the operator's ac
 | `company.product_maturity` | `pre_pmf`, `finding_fit`, `post_pmf`, `scaling_product`, `multi_product`, `unknown` |
 | `company.go_to_market_motion` | `enterprise_sales`, `product_led`, `consumer`, `marketplace`, `platform_or_ecosystem`, `hybrid`, `unknown` |
 | `market.jurisdiction` | `US` for the target company in this version of GStack |
-| `role.mandate` | `strategy_and_operations`, `business_operations`, `chief_of_staff`, `special_projects` |
+| `role.mandate` | `strategy_and_operations`, `business_operations`, `chief_of_staff`, `special_projects`, `strategic_finance` |
 | `role.authority` | `decision_owner`, `delegated_owner`, `influence_without_authority`, `coordinator` |
 | `operating.maturity` | `founder_held`, `emerging`, `repeatable`, `scaled_governed` |
 | `governance.regime` | `venture_private`, `public_company`, `regulated` |

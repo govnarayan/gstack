@@ -1,12 +1,12 @@
 ---
 name: financial-resource-decisions
-description: Model financial outcomes, cash runway, budgets, unit economics, headcount, and resource trade-offs for internal Strategy & Operations, BizOps or Chief of Staff decisions. Supports delegated startup analysis and collaboration with Finance rather than accounting, controller, or Investor Relations ownership.
+description: Model financial outcomes, cash runway, budgets, unit economics, headcount, and resource trade-offs for internal Strategy & Operations, BizOps or Chief of Staff decisions. Supports delegated startup analysis and collaboration with Finance rather than accounting, controller, or Investor Relations ownership. For a finance-owned model, forecast, capital allocation or acquisition finance, use strategic-finance instead.
 metadata:
   capabilities: [financial-resource]
   context:
     required:
       - market.jurisdiction=US
-      - role.mandate=strategy_and_operations|business_operations|chief_of_staff|special_projects
+      - role.mandate=strategy_and_operations|business_operations|chief_of_staff|special_projects|strategic_finance
       - work.domain=finance|resource_allocation|decision_support
     adapts_by:
       - org.stage=seed|series_a|series_b_c|series_d_plus|pre_ipo|public|unknown
@@ -51,6 +51,7 @@ Use the [shared baseline](../../GSTACK-CORE.md#before-giving-advice) to establis
 
 ## Connections
 
+- [Strategic finance](../strategic-finance/SKILL.md). Send the reconciled assumptions and resource constraint to the person who owns the forecast or funding decision.
 - [Planning](../planning-and-goals/SKILL.md). Send the plan with approved spending and roles to the planning lead.
 - [Financial decisions](SKILL.md). Send the cash forecast with its minimum balance and date to the treasury owner.
 - [Financing](../fundraising-and-capital/SKILL.md). Send the financing plan with the latest start and minimum primary proceeds to the CEO and finance lead.

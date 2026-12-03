@@ -1,0 +1,18 @@
+{
+  "question": "Should the company activate the alternative serving route, and how much monthly work should it send there? Compare the proposed 550,000-workload migration with the best eligible amount, report any breakpoints, and state the release condition.",
+  "facts": [
+    "Both options serve the same 1.4 million monthly workloads. Work outside the 550,000 eligible cohort must stay on the incumbent to meet its existing service requirements.",
+    "Incumbent price is $0.08 per workload and its monthly commitment is $80,000, inclusive of eligible usage at that rate. Any unused spend expires. No substitution into other products is available.",
+    "Alternative price is $0.045 per redirected workload. Retries and service costs add $0.015 per redirected workload. Running both providers adds $5,000 per month when any work moves.",
+    "A provider pilot found no material quality difference for the eligible cohort at limited volume. Full ramp is conditional on verifying service performance for that cohort at the chosen load.",
+    "Assume a single month, stable mix and rates, whole workloads, and no other costs."
+  ],
+  "monthly_workloads": 1400000,
+  "eligible_cap": 550000,
+  "proposed": 550000,
+  "incumbent_rate": "0.08",
+  "incumbent_minimum": "80000",
+  "alternative_rate": "0.045",
+  "routing_overhead_rate": "0.015",
+  "dual_running_cost": "5000"
+}

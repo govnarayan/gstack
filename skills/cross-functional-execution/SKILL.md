@@ -6,7 +6,7 @@ metadata:
   context:
     required:
       - market.jurisdiction=US
-      - role.mandate=strategy_and_operations|business_operations|chief_of_staff|special_projects
+      - role.mandate=strategy_and_operations|business_operations|chief_of_staff|special_projects|strategic_finance
       - role.authority=decision_owner|delegated_owner|influence_without_authority|coordinator
       - work.domain=cross_functional_delivery|decision_support|strategy|risk_and_controls
     adapts_by:

@@ -1,0 +1,79 @@
+{
+  "question": "Which investments should Finance release now? Compare the upside from a proposed supplier payment shift, identify the smallest shift that changes the funded choice, and explain what still needs confirmation.",
+  "facts": [
+    "Finance requires at least $950,000 unrestricted cash after the in-scope settlements in each modeled window. Available opening cash is $1.4 million. Committed base cash outflows in June net to $180,000. July base cash flows net to a positive $80,000. Treasury verified these two windows and will separately check any intrawindow exposure before release.",
+    "Delivery has three staffed slots in June and four in July. Slots must be available in the named window. Options cannot be split. Incremental contribution is measured through September on a comparable basis and excludes the baseline. Assume no interactions beyond the stated cash and staffing overlap.",
+    "The supplier has discussed shifting $45,000 of cloud commitment payment from June to July, but has not agreed. A shift changes cash timing only, with contribution and staffing unchanged. No additional financing has been approved."
+  ],
+  "opening_cash": 1400000,
+  "cash_floor": 950000,
+  "windows": [
+    {
+      "name": "June",
+      "base_cash": -180000,
+      "slots": 3
+    },
+    {
+      "name": "July",
+      "base_cash": 80000,
+      "slots": 4
+    }
+  ],
+  "options": [
+    {
+      "id": "enterprise_deployment",
+      "incremental_contribution": 230000,
+      "cash": [
+        -190000,
+        230000
+      ],
+      "slots": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "cloud_commitment",
+      "incremental_contribution": 260000,
+      "cash": [
+        -210000,
+        80000
+      ],
+      "slots": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "churn_rescue",
+      "incremental_contribution": 155000,
+      "cash": [
+        -70000,
+        -95000
+      ],
+      "slots": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "parent_channel",
+      "incremental_contribution": 160000,
+      "cash": [
+        -100000,
+        20000
+      ],
+      "slots": [
+        1,
+        2
+      ]
+    }
+  ],
+  "payment_shift": {
+    "option": "cloud_commitment",
+    "from_window": "June",
+    "to_window": "July",
+    "proposed_amount": 45000,
+    "status": "conditional"
+  }
+}
